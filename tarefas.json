@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "titulo": "Trabalho Back-End ",
+    "descricao": "Realizar uma agenda ",
+    "data": "2026-08-01",
+    "horario": "05:30",
+    "categoria": "Trabalho",
+    "prioridade": "Alta",
+    "concluida": true
+  },
+  {
+    "id": 2,
+    "titulo": "Fazer ligação com a minha amiga SASA",
+    "descricao": "",
+    "data": "22/08/2026",
+    "horario": "18:15",
+    "categoria": "Pessoal",
+    "prioridade": "Alta",
+    "concluida": false
+  }
+]

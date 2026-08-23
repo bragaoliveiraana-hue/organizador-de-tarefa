@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organizador de Tarefas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Organizador de Tarefas</h1>
+    <p>Organize suas tarefas, trabalhos, compromissos e eventos da semana.</p>
+  </header>
+
+  <main>
+    <!-- FORMULÁRIO -->
+    <section class="cartao formulario">
+      <h2>Nova tarefa</h2>
+      <form id="form-tarefa">
+        <div class="campo">
+          <label for="titulo">Título</label>
+          <input type="text" id="titulo" name="titulo" placeholder="Ex: Trabalho de Back-End" required />
+        </div>
+
+        <div class="campo">
+          <label for="descricao">Descrição</label>
+          <textarea id="descricao" name="descricao" placeholder="Ex: Finalizar cadastro de produtos"></textarea>
+        </div>
+
+        <div class="linha">
+          <div class="campo">
+            <label for="data">Data</label>
+            <input type="text" id="data" name="data" placeholder="Ex: dd/mm/aaaa" required />
+          </div>
+
+          <div class="campo">
+            <label for="horario">Horário</label>
+            <input type="time" id="horario" name="horario" />
+          </div>
+        </div>
+
+        <div class="linha">
+          <div class="campo">
+            <label for="categoria">Categoria</label>
+            <select id="categoria" name="categoria" required>
+              <option value="">Selecione...</option>
+              <option value="Estudo">Estudo</option>
+              <option value="Trabalho">Trabalho</option>
+              <option value="Pessoal">Pessoal</option>
+              <option value="Evento">Evento</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="prioridade">Prioridade</label>
+            <select id="prioridade" name="prioridade" required>
+              <option value="">Selecione...</option>
+              <option value="Baixa">Baixa</option>
+              <option value="Média">Média</option>
+              <option value="Alta">Alta</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="mensagem-erro" class="erro"></p>
+
+        <button type="submit">Adicionar Tarefa</button>
+      </form>
+    </section>
+
+  <section class="cartao filtros">
+      <div class="campo">
+        <label for="filtro-status">Status</label>
+        <select id="filtro-status">
+          <option value="todas">Todas</option>
+          <option value="pendentes">Pendentes</option>
+          <option value="concluidas">Concluídas</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="filtro-categoria">Categoria</label>
+        <select id="filtro-categoria">
+          <option value="todas">Todas</option>
+          <option value="Estudo">Estudo</option>
+          <option value="Trabalho">Trabalho</option>
+          <option value="Pessoal">Pessoal</option>
+          <option value="Evento">Evento</option>
+          <option value="Outro">Outro</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- LISTA DE TAREFAS -->
+    <section class="lista-tarefas" id="lista-tarefas">
+      <!-- As tarefas serão inseridas aqui via JavaScript -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
